@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>COMO Privacy Policy</title>
+<style>
+  body {
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+    color: #1a1a1d;
+    max-width: 720px;
+    margin: 40px auto;
+    padding: 0 24px 80px;
+    background: #fff;
+  }
+  h1 { font-size: 32px; margin: 0 0 6px; }
+  h2 { font-size: 20px; margin: 36px 0 8px; }
+  h3 { font-size: 16px; margin: 22px 0 6px; font-weight: 600; }
+  p, li { font-size: 15px; }
+  ul { padding-left: 24px; }
+  .meta { color: #666; font-size: 13px; margin-bottom: 32px; }
+  a { color: #2563eb; }
+  hr { border: 0; border-top: 1px solid #eee; margin: 40px 0; }
+  .contact { background: #f7f7f8; padding: 16px 20px; border-radius: 10px; }
+  code { font-family: "SF Mono", Menlo, monospace; background: #f0f0f1; padding: 1px 5px; border-radius: 4px; font-size: 14px; }
+</style>
+</head>
+<body>
+
+<h1>COMO Privacy Policy</h1>
+<div class="meta">Last updated: May 20, 2026 · Effective immediately for app version 1.0 and later.</div>
+
+<p>This Privacy Policy describes how COMO ("we", "us", "the app") collects, uses, and protects your information when you use the COMO iOS application. By using COMO you agree to the practices described below.</p>
+
+<h2>1. Information We Collect</h2>
+
+<h3>1.1 Account Information</h3>
+<p>When you sign up, we collect:</p>
+<ul>
+  <li>Your name (first + last)</li>
+  <li>Your email address (provided via Sign in with Apple or Google Sign-In)</li>
+  <li>A profile photo or short video you upload during onboarding</li>
+  <li>A short bio you write (5 words or less)</li>
+  <li>Five mood emojis you select to represent yourself</li>
+  <li>A signature you draw within the app</li>
+  <li>Activity categories you select (e.g., "Coffee", "Studying")</li>
+  <li>A unique account identifier (Firebase Auth UID)</li>
+</ul>
+
+<h3>1.2 Friendship Data</h3>
+<ul>
+  <li>Your friend connections — other COMO users you've added and who've accepted you</li>
+  <li>Your unique friend code (used to add others)</li>
+  <li>Friend group memberships you create</li>
+  <li>Direct chat messages you send and receive with friends</li>
+</ul>
+
+<h3>1.3 Hangout &amp; Session Data</h3>
+<p>COMO automatically detects when you spend time with friends and creates "hangout" records that include:</p>
+<ul>
+  <li>Date, time, and duration of each hangout</li>
+  <li>Approximate venue name and coordinates (see Section 1.5)</li>
+  <li>Which friends were present</li>
+  <li>Optional photos, videos, signatures, and notes you add via the post-session journey</li>
+  <li>Phone-free time accumulated during the hangout</li>
+</ul>
+
+<h3>1.4 Bluetooth Proximity Data</h3>
+<p>To detect when you're near friends, COMO uses Bluetooth Low Energy (BLE) and MultipeerConnectivity:</p>
+<ul>
+  <li>Your device broadcasts a rotating, short-lived anonymous identifier so nearby mutual friends can detect your presence.</li>
+  <li>We receive broadcasts from nearby COMO users; only mutual friends (where both users have explicitly accepted each other) can resolve your identifier.</li>
+  <li>There is <strong>no stranger discovery</strong>. Non-friends cannot detect you, locate you, or learn anything about you via Bluetooth.</li>
+  <li>Raw Bluetooth scan data is processed on-device and never transmitted to our servers. Only resolved friend-proximity events are recorded.</li>
+  <li>You can disable Bluetooth permission at any time in iOS Settings &rarr; COMO &rarr; Bluetooth.</li>
+</ul>
+
+<h3>1.5 Location Information</h3>
+<ul>
+  <li>When a hangout begins, COMO uses your device's location to suggest a venue name (e.g., "Da Vinci Coffee") via Apple Maps &rarr; MapKit on-device POI lookup.</li>
+  <li>Approximate coordinates are stored with the hangout record so the location can appear on your private map and on your profile.</li>
+  <li>Location permission is <strong>When In Use</strong> only — we do NOT track location in the background or when the app is closed.</li>
+  <li>Coordinates are never sent to advertising networks or data brokers.</li>
+  <li>You can disable Location permission at any time in iOS Settings &rarr; COMO &rarr; Location.</li>
+</ul>
+
+<h3>1.6 Phone Usage Data</h3>
+<ul>
+  <li>During a hangout, COMO records when your phone is locked vs unlocked and whether the device is face-up vs face-down (via Core Motion).</li>
+  <li>This data is used to compute "phone-free time" — a non-judgmental visualization of your in-person presence.</li>
+  <li>COMO does <strong>not</strong> use Apple's Family Controls / Screen Time / DeviceActivity APIs.</li>
+  <li>We do not capture which apps you used, what was on your screen, what you typed, or any other content. Only "phone interacted with" vs "phone at rest" is recorded.</li>
+</ul>
+
+<h3>1.7 Camera, Photos, and Microphone</h3>
+<ul>
+  <li>You can attach photos and short videos to hangout cards and your profile card. Media is uploaded to our secure cloud storage only when you save a card.</li>
+  <li>We only access the camera, photo library, or microphone when you explicitly use a feature that requires it.</li>
+  <li>You can revoke each permission at any time in iOS Settings.</li>
+</ul>
+
+<h3>1.8 Notifications</h3>
+<ul>
+  <li>COMO may send local notifications (e.g., "you've been hanging out a while — still together?") and push notifications via Firebase Cloud Messaging for chat messages and friend requests.</li>
+  <li>You control notification permission in iOS Settings &rarr; COMO &rarr; Notifications.</li>
+</ul>
+
+<h3>1.9 Diagnostic Data</h3>
+<ul>
+  <li>We collect crash reports and basic performance metrics via Firebase Crashlytics.</li>
+  <li>Reports include device model, OS version, and stack traces — never the content of your data.</li>
+  <li>Reports are linked to your Firebase Auth UID so we can correlate them with support requests.</li>
+</ul>
+
+<h2>2. How We Use Your Information</h2>
+<p>We use your information to:</p>
+<ul>
+  <li>Provide the core experience: detect friends nearby, time your hangouts, build your profile and your map of shared places.</li>
+  <li>Authenticate you and keep your account secure.</li>
+  <li>Sync your data across devices you sign into.</li>
+  <li>Send in-app and push notifications you've opted into.</li>
+  <li>Improve the app via aggregated, anonymized analytics and crash reports.</li>
+  <li>Detect and prevent fraud, abuse, and violations of our Terms.</li>
+  <li>Comply with legal obligations.</li>
+</ul>
+
+<p>We do <strong>not</strong>:</p>
+<ul>
+  <li>Sell your personal data.</li>
+  <li>Use your data for third-party advertising.</li>
+  <li>Share your hangout records, location, photos, signatures, or messages with anyone outside COMO and the third-party processors listed in Section 3.</li>
+  <li>"Track" you across other apps or websites in the sense defined by Apple's App Tracking Transparency framework.</li>
+</ul>
+
+<h2>3. Third-Party Services</h2>
+<p>COMO relies on the following third-party services. Each operates under its own privacy policy:</p>
+<ul>
+  <li><strong>Firebase</strong> (Google LLC) — authentication, database (Cloud Firestore), file storage (Cloud Storage), push notifications (FCM), crash reporting (Crashlytics), serverless functions (Cloud Functions). <a href="https://firebase.google.com/support/privacy">Firebase Privacy</a> · <a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+  <li><strong>Google Sign-In</strong> (Google LLC) — third-party authentication option. <a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+  <li><strong>Sign in with Apple</strong> (Apple Inc.) — third-party authentication option. <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a></li>
+  <li><strong>Apple Maps / MapKit</strong> (Apple Inc.) — on-device venue name lookup. Apple processes these requests under its own privacy policy and does not link them to your COMO account. <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a></li>
+  <li><strong>MapLibre + OpenFreeMap</strong> — open-source map rendering libraries used to display map tiles. No personal data is sent to these services.</li>
+</ul>
+
+<h2>4. Data Retention</h2>
+<ul>
+  <li>Your account data is retained for as long as your account remains active.</li>
+  <li>You can request account deletion at any time via <strong>Settings &rarr; Account &rarr; Delete Account</strong>. Deletion cascades within 30 days and removes your profile, friend edges, posted hangout cards, chat history, and Firebase Auth record.</li>
+  <li>Hangout records you've shared with a friend may persist on that friend's device until they choose to delete them; the canonical server-side record is removed when you delete your account.</li>
+  <li>Aggregated, anonymized analytics and crash reports may be retained indefinitely.</li>
+</ul>
+
+<h2>5. Your Rights</h2>
+<p>You have the right to:</p>
+<ul>
+  <li><strong>Access</strong> your data — visible in the app via Profile, Album, Map, and Settings.</li>
+  <li><strong>Edit</strong> your profile and content — via Settings &rarr; Profile and the back-of-card pencil icon.</li>
+  <li><strong>Delete</strong> your account — Settings &rarr; Account &rarr; Delete Account.</li>
+  <li><strong>Block</strong> other users — Friend page menu &rarr; Block. Blocking is silent (the blocked user is not notified).</li>
+  <li><strong>Report</strong> harmful content or behavior — Friend page menu or chat header &rarr; Report. Reports are reviewed and acted on within 24 hours where possible.</li>
+  <li><strong>Withdraw permission</strong> for Bluetooth, Location, Notifications, Camera, Photos, or Motion — in iOS Settings &rarr; COMO.</li>
+</ul>
+
+<p>If you are in the European Union, United Kingdom, California, or another jurisdiction with comprehensive privacy laws (e.g., GDPR, UK GDPR, CCPA, LGPD), you have additional rights including data portability, the right to object to processing, and the right to lodge a complaint with your local data protection authority. Contact us at the email in Section 9 to exercise these rights.</p>
+
+<h2>6. Children</h2>
+<p>COMO is not directed to children under 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided us with personal information, please contact us and we will delete it. In the European Economic Area, the minimum age may be 16 depending on local law.</p>
+
+<h2>7. Security</h2>
+<p>We use industry-standard security practices, including:</p>
+<ul>
+  <li>TLS (HTTPS) encryption for all data in transit.</li>
+  <li>Firebase Cloud Storage and Cloud Firestore encryption at rest.</li>
+  <li>Authentication tokens managed by Firebase Auth with rotation and expiry.</li>
+  <li>Per-user data isolation enforced by Firestore Security Rules.</li>
+  <li>Code signed and distributed exclusively through Apple's App Store and TestFlight.</li>
+</ul>
+<p>No system is 100% secure. If you believe your account has been compromised, contact us immediately at the email in Section 9.</p>
+
+<h2>8. Changes to This Policy</h2>
+<p>We may update this Privacy Policy from time to time. The "Last updated" date at the top will reflect the most recent revision. Material changes will be communicated in-app and, where required by law, by email.</p>
+
+<h2>9. Contact</h2>
+<div class="contact">
+  <p style="margin-top:0"><strong>COMO Privacy Team</strong></p>
+  <p style="margin-bottom:0">Email: <a href="mailto:como.app.official@gmail.com">como.app.official@gmail.com</a></p>
+</div>
+
+<hr>
+
+<p style="color:#666; font-size:13px">COMO is developed and operated by an independent developer. This policy is governed by the laws of Taiwan, R.O.C., without regard to conflict-of-laws principles. Disputes will be resolved in the courts of Taipei, Taiwan.</p>
+
+</body>
+</html>
